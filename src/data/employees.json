@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Иван Иванов", "department": "IT", "salary": 80000 },
+  { "id": 2, "name": "Анна Петрова", "department": "HR", "salary": 70000 },
+  { "id": 3, "name": "Сергей Сидоров", "department": "Sales", "salary": 65000 },
+  { "id": 4, "name": "Мария Кузнецова", "department": "IT", "salary": 95000 },
+  { "id": 5, "name": "Дмитрий Смирнов", "department": "Sales", "salary": 72000 },
+  { "id": 6, "name": "Елена Волкова", "department": "HR", "salary": 68000 },
+  { "id": 7, "name": "Алексей Морозов", "department": "IT", "salary": 88000 },
+  { "id": 8, "name": "Ольга Новикова", "department": "Sales", "salary": 76000 }
+]
