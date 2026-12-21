@@ -44,4 +44,10 @@ function onSort(key) {
     sortOrder.value = 'asc'
   }
 }
+
+function handleDelete(employee) {
+  if (!confirm(`Удалить сотрудника «${employee.name}»?`)) return
+  employees.value = employees.value.filter(e => e.id !== employee.id)
+  persist()
+}
 </script>
